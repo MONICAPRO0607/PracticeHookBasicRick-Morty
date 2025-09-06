@@ -1,0 +1,36 @@
+.character-card {
+  width: 200px;
+  margin: 15px;
+  padding: 10px;
+  border-radius: 12px;
+  background-color: #f5f5f5;
+  text-align: center;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.character-image-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.character-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.6s ease;
+}
+
+.character-image.rotated {
+  transform: rotate(180deg);
+}
+
+.character-name {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #333;
+}
